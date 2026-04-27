@@ -1,0 +1,6 @@
+//MO000-001.TXT ANA00000 TO ANA00001
+Conducteur		NFI		new file
+Vehicule		NFI		new file
+Trajet		NFI		new file
+Constraint_Trajet_Conducteur		NWL	Conducteur (ConducteurID) and Trajet (ConducteurID)	New link between Conducteur (ConducteurID) and Trajet (ConducteurID)
+Constraint_Trajet_Vehicule		NWL	Vehicule (VehiculeID) and Trajet (VehiculeID)	New link between Vehicule (VehiculeID) and Trajet (VehiculeID)
